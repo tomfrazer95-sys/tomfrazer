@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-canvas font-sans text-fg;
+  }
+  ::selection {
+    @apply bg-brand-600/15 text-fg;
+  }
+}
+
+@layer components {
+  .section-inner {
+    @apply mx-auto w-full max-w-content px-6 md:px-10;
+  }
+  .section-pad {
+    @apply py-20 md:py-24 lg:py-28;
+  }
+  .heading-hero {
+    @apply text-balance font-bold tracking-tight text-fg;
+    @apply text-4xl sm:text-5xl lg:text-6xl;
+  }
+  .heading-xl {
+    @apply text-balance font-semibold tracking-tight text-fg;
+    @apply text-3xl sm:text-4xl;
+  }
+  .heading-lg {
+    @apply text-balance font-semibold tracking-tight text-fg;
+    @apply text-xl sm:text-2xl;
+  }
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.18em] text-fg-subtle;
+  }
+  .text-lead {
+    @apply text-pretty text-lg font-normal leading-relaxed text-fg-subtle sm:text-xl sm:leading-[1.7];
+  }
+  .text-body {
+    @apply text-pretty text-base leading-[1.75] text-fg/90;
+  }
+  .bg-gradient-hero {
+    @apply bg-gradient-to-b from-canvas to-[#EEF2FF]/50;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
